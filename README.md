@@ -19,11 +19,11 @@ I'm a **Software Architect** with **18 years** of experience designing and imple
 
 ## 🚀 Public Repos
 
-### 🔐 [Privacy AI Platform](https://github.com/thiepvu/fastapi-clean-architecture-master)
+### 🔐 [FastAPI Clean Architecture](https://github.com/thiepvu/fastapi-clean-architecture-master)
 Production-ready SaaS platform for privacy-preserving data transformation using **FastAPI** and **Clean Architecture**.
 
 **Highlights:**
-- 🏗️ 4 Bounded Contexts with **DDD** principles
+- 🏗️ Bounded Contexts with **DDD** principles
 - 🔒 Privacy Core Library (Python/Rust/Cython)
 - ⚡ 95% test coverage, processing **1M+ requests/month**
 - 🎯 3x faster anonymization performance
