@@ -142,15 +142,6 @@ Full-stack enterprise CRM monorepo with **NestJS** backend and **Next.js** front
 - ✅ Cloud-Native Delivery
 - ✅ C4 / System Diagram Documentation
 
-## 📊 GitHub Stats
-
-<div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thiepvu&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thiepvu&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ## 🎯 Domain Expertise
 
