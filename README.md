@@ -9,39 +9,69 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Architect** with **18 years** of experience designing and implementing enterprise-scale systems. I specialize in building cloud-native applications, microservices architectures, and modern full-stack solutions.
+I'm a **Technical Architect** and **AI Architect** with **18+ years** of experience designing enterprise platforms, AI-enabled systems, and scalable full-stack solutions. I specialize in LLM integration, RAG pipelines, AI workflow orchestration, microservices, and ERP/workflow system architecture.
 
-- 🔭 Currently working on **Privacy-Preserving AI** and **Enterprise CRM** platforms
-- 🌱 Exploring **Symbolic AI**, **Federated Learning**, and **Zero-Knowledge Proofs**
-- 💡 Passionate about **Clean Architecture**, **DDD**, and **System Design**
+- 🔭 Currently building **sovereign AI platforms** (LLM gateway, RAG, memory systems) and **ERP ecosystems**
+- 🤖 Hands-on with **LLM orchestration**, **RAG**, **AI agents**, **fine-tuning pipelines**, and **AI observability**
+- 🌱 Exploring **symbolic AI**, **federated learning**, and **privacy-preserving data systems**
+- 💡 Passionate about **Clean Architecture**, **DDD**, **C4 diagrams**, and **system design**
 - 📫 Reach me at: **vuvanthiep84@gmail.com**
 - 📍 Based in **Ho Chi Minh City, Vietnam**
 
-## 🚀 Public Repos
+## 🚀 Featured Projects
 
-### 🔐 [FastAPI Clean Architecture](https://github.com/thiepvu/fastapi-clean-architecture-master)
+### 🤖 AI Platform Architecture — AIProxy & AYITA / realm
+Sovereign enterprise AI platform architecture spanning **multi-provider LLM gateway**, **RAG**, **memory systems**, **AI workflow orchestration**, and **local inference**.
+
+**Highlights:**
+- 🧠 Multi-vendor LLM gateway for **OpenAI**, **Anthropic**, and **Gemini**
+- 🔎 Tenant-isolated **RAG** and long-term memory architecture
+- ⚙️ Durable workflows with **Temporal** and async processing with **Celery**
+- 📈 AI observability, governance, token analytics, and privacy controls
+- 🧩 Fine-tuning-ready architecture with model registry and evaluation direction
+
+**Tech Stack:** `Python` `FastAPI` `Next.js` `PostgreSQL` `Redis` `Qdrant` `Weaviate` `Temporal` `Celery` `Docker` `Kubernetes` `Langfuse` `vLLM`
+
+---
+
+### 🏭 ERP Architecture — DiamondLab Ecosystem
+Multi-surface dental-lab ERP ecosystem covering legacy web, administration portal, and mobile/tablet workflow applications.
+
+**Highlights:**
+- 🏗️ Architecture evolution from legacy **ASP.NET MVC** to modern **.NET + Angular + Next.js**
+- 🔐 Store-scoped authorization and multi-surface workflow consistency
+- 🔄 Item-level production and delivery workflow engine with audit history
+- 📡 Real-time operations sync via **SSE**, **Redis**, and containerized deployment
+- 🧭 Architecture documentation including **C4/system diagrams** and integration guides
+
+**Tech Stack:** `.NET` `ASP.NET Core` `Angular` `Next.js` `React` `SQL Server` `Redis` `Docker Compose` `SSE`
+
+---
+
+### 🔐 [Privacy AI Platform](https://github.com/thiepvu/fastapi-clean-architecture-master)
 Production-ready SaaS platform for privacy-preserving data transformation using **FastAPI** and **Clean Architecture**.
 
 **Highlights:**
-- 🏗️ Bounded Contexts with **DDD** principles
-- 🔒 Privacy Core Library (Python/Rust/Cython)
-- ⚡ 95% test coverage, processing **1M+ requests/month**
-- 🎯 3x faster anonymization performance
+- 🏗️ 4 bounded contexts with **DDD** principles
+- 🔒 Privacy Core Library (**Python/Rust/Cython**)
+- ⚡ **95% test coverage**, processing **1M+ requests/month**
+- 🎯 **3x faster** anonymization performance
 
 **Tech Stack:** `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Redis` `Docker`
 
 ---
 
 ### 📊 [CRM & Marketing Platform](https://github.com/thiepvu/nestjs-clean-architecture-master)
-Full-stack enterprise CRM monorepo with **NestJS** backend and **Next.js 15** frontend.
+Full-stack enterprise CRM monorepo with **NestJS** backend and **Next.js** frontend.
 
 **Highlights:**
 - 🎨 Feature-based architecture for frontend
-- 🔧 Multi-protocol support (HTTP/gRPC/WebSocket)
-- 👥 Supporting **50K+ daily users**
-- ⚡ 70% reduction in build time with Turborepo
+- 🔧 Multi-protocol support (**HTTP/gRPC/WebSocket**)
+- 🧱 Clean modular monorepo with shared packages
+- ⚡ **70% reduction** in build time with Turborepo
+- 🤖 AI-ready patterns for chatbot and automated data classification
 
-**Tech Stack:** `NestJS` `TypeORM` `Next.js 15` `React 19` `Tailwind CSS` `pnpm` `Turborepo`
+**Tech Stack:** `NestJS` `TypeORM` `Next.js` `React` `TypeScript` `Tailwind CSS` `pnpm` `Turborepo`
 
 ---
 
@@ -65,10 +95,12 @@ Full-stack enterprise CRM monorepo with **NestJS** backend and **Next.js 15** fr
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### Databases
+### Databases & Data Platforms
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 ### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -76,57 +108,75 @@ Full-stack enterprise CRM monorepo with **NestJS** backend and **Next.js 15** fr
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-### Tools & Others
+### AI & Tooling
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=for-the-badge&logoColor=white)
+![Temporal](https://img.shields.io/badge/Temporal-000000?style=for-the-badge&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ## 📈 Architecture Expertise
 
+### AI Architecture
+- ✅ LLM Gateway & Multi-Provider Routing
+- ✅ RAG Pipelines & Vector Retrieval
+- ✅ AI Workflow Orchestration
+- ✅ Long-Term Memory Systems
+- ✅ Fine-Tuning Pipeline Design
+- ✅ AI Observability & Governance
+
 ### Backend Patterns
 - ✅ Microservices Architecture
 - ✅ Clean Architecture
 - ✅ Domain-Driven Design (DDD)
-- ✅ Event-Driven Architecture (EDD)
+- ✅ Event-Driven Architecture
 - ✅ Modular Monolithic
+- ✅ Multi-Tenant SaaS
 
-### Frontend Patterns
+### Frontend & Platform Patterns
 - ✅ Feature-Based Architecture
-- ✅ Clean Architecture for Frontend
 - ✅ Component-Driven Design
-- ✅ Atomic Design
+- ✅ ERP/Workflow System Design
+- ✅ API-First Integration
+- ✅ Cloud-Native Delivery
+- ✅ C4 / System Diagram Documentation
 
-### Modern Architectures
-- ✅ API-First
-- ✅ JAMStack
-- ✅ Serverless
-- ✅ Cloud-Native
-- ✅ Headless CMS
+## 📊 GitHub Stats
 
+<div align="center">
+  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thiepvu&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thiepvu&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ## 🎯 Domain Expertise
 
-- 💳 **E-Commerce & Retail** - Payment processing, inventory management
-- 🏢 **Enterprise Systems** - ERP, CRM, Audit Management
-- 🔗 **Blockchain & Fintech** - DEX, DeFi protocols, tokenization
-- 🏥 **Healthcare & Data Privacy** - HIPAA compliance, federated analytics
-- 🏠 **Real Estate** - Property management, listing platforms
-- ✈️ **Aviation & B2B** - Procurement, marketplace systems
+- 🤖 **AI Platforms** - LLM gateway, RAG, memory systems, AI workflow orchestration
+- 🏢 **Enterprise Systems** - ERP, CRM, audit management, workflow platforms
+- 🔐 **Healthcare & Data Privacy** - privacy-preserving analytics, anonymization, secure collaboration
+- 🔗 **Blockchain & Fintech** - DEX, DeFi protocols, tokenization, compliance systems
+- 🏠 **Real Estate** - property management, listing platforms, AI-assisted search
+- ✈️ **Aviation & B2B** - procurement, marketplace systems, inventory workflows
 
 ## 🏆 Key Achievements
 
-- 🎯 **10+ Enterprise Projects** delivered across diverse industries
-- 👥 Led teams of **5-15 engineers** with 95% sprint completion rate
-- ⚡ Reduced deployment time by **70%** through CI/CD optimization
-- 📈 Improved code quality from **60 to 95** through best practices
+- 🎯 **10+ enterprise-scale systems** delivered across ERP, CRM, AI, blockchain, audit, and privacy-focused domains
+- 👥 Led teams of **5-15 engineers** and established engineering standards, code review, and delivery discipline
+- 🚀 Designed systems handling **millions of transactions** and large-scale document/data processing workloads
+- ⚡ Reduced deployment time by **70%** through CI/CD and platform engineering improvements
+- 📈 Improved code quality and maintainability through **Clean Architecture**, **DDD**, and modular platform design
+- 🧠 Expanded into **AI Architect** scope with LLM integration, RAG, memory systems, and workflow orchestration
 
 ## 🤝 Let's Connect!
 
 I'm always interested in:
-- 💼 **Consulting opportunities** for enterprise architecture
-- 🎓 **Speaking engagements** about system design and architecture
+- 🤖 **AI architecture** discussions — LLM platforms, RAG, agents, orchestration
+- 💼 **Consulting opportunities** for enterprise and AI-enabled systems
 - 🤝 **Collaboration** on open-source projects
-- 💡 **Technical discussions** about architecture patterns
+- 💡 **Technical discussions** about system design and architecture patterns
 
 <div align="center">
 
